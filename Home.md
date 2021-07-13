@@ -1,1 +1,1 @@
-Welcome to the jagho-digital-transformation-project wiki!
+Welcome to the JCS Digital Transformation Project wiki!
