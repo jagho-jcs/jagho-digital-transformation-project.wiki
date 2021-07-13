@@ -4,7 +4,7 @@
 
 ###  Pledge  
   * [Our Pledge](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
-* Standards  
+### Standards  
   * [Our Standards](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
 * Responsibilities  
   * [Our Responsibilities](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
