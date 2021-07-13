@@ -8,4 +8,5 @@
 * [Enforcement](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Enforcement)
 * [Attribution](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Attribution)  
 ### Repository Structure 
-[Structure of the Repository](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
+* [Structure of the Repository](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
+* [How to use this Repository](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/How-to-use-this-repository)
