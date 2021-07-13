@@ -1,5 +1,3 @@
-## Structure of the repository :card_index:
-
 | Folder 			  | Content 													    		  |
 | ------------------  | ------------------------------------------------------------------------- |
 | aws-keys 		      | Keys used at JCS to access EC2 instances                                  |
