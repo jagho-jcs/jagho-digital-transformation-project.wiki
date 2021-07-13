@@ -1,12 +1,10 @@
 ##  glossary
 ### Code Of Conduct
-###  Pledge  
- ****[Our Pledge](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)****
-### Standards  
-  * [Our Standards](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
-* Responsibilities  
-  * [Our Responsibilities](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
-* Scope  
+ 
+* [Our Pledge](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
+* [Our Standards](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
+* [Our Responsibilities](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
+
   * [The Scope](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
 * Enforcement  
   * [Enforcement](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
