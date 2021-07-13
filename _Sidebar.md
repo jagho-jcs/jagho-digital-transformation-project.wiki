@@ -13,5 +13,5 @@
 * [Infrastructure as code](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Infrastructure-as-code)
 * [Terraform Modules](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Terraform-Modules)
 * [Requirements](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Requirements)
-### Security Best Practice Structure
+### Security Best Practice
 * [Enable MFA](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Enabling-MFA)
