@@ -5,7 +5,7 @@
 * [Our Standards](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Our-Standards)
 * [Our Responsibilities](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Our-Responsibilites)
 * [The Scope](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Scope)
-* [Enforcement](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
+* [Enforcement](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Enforcement)
 * [Attribution](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)  
 ### Repository Structure 
 [Structure of the Repository](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
