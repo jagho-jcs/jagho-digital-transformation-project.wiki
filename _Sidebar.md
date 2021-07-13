@@ -2,7 +2,7 @@
 ### Code Of Conduct
  
 * [Our Pledge](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Our-Pledge)
-* [Our Standards](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
+* [Our Standards](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Our-Standards)
 * [Our Responsibilities](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
 * [The Scope](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
 * [Enforcement](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
