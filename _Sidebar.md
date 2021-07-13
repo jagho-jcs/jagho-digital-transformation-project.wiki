@@ -10,6 +10,6 @@
 ### Repository Structure 
 * [Structure of the Repository](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Structure-of-the-repository)
 * [How to use this Repository](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/How-to-use-this-repository)
-* [Infrastructure as code]()
-* [Terraform Modules]()
-* [Requirements]()
+* [Infrastructure as code](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Infrastructure-as-code)
+* [Terraform Modules](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Terraform-Modules)
+* [Requirements](https://github.com/jagho-jcs/jagho-digital-transformation-project/wiki/Requirements)
