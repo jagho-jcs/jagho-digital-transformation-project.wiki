@@ -5,4 +5,4 @@ Ideally, no one should be running the Terraform scripts directly. Terraform gene
 
 Therefore, we need to run all the automation from a centralised point, using a Jenkins server:
 
-https://jenkins.dev.jagho.tk
+www.jagho.tk
