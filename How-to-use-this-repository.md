@@ -5,4 +5,4 @@ Ideally, no one should be running the Terraform scripts directly. Terraform gene
 
 Therefore, we need to run all the automation from a centralised point, using a Gitlab-CI:
 
-www.jagho.tk
+https://jagho.info
